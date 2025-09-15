@@ -6,7 +6,7 @@ public class main {
         Scanner scanner = new Scanner(System.in);
         Random random = new Random();
 
-        System.out.print("How many dice do you want to roll? ");
+        System.out.print("How many dice do you want to roll!? ");
         int numDice = scanner.nextInt();
 
         System.out.print("How many sides should each die have? " );
